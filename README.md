@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0027-remove-element) |
 | [0485-max-consecutive-ones](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0485-max-consecutive-ones) |
 | [1672-richest-customer-wealth](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/1672-richest-customer-wealth) |
@@ -16,5 +17,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
