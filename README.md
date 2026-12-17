@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0027-remove-element) |
+| [0053-maximum-subarray](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0053-maximum-subarray) |
 | [0303-range-sum-query-immutable](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0724-find-pivot-index) |
@@ -30,4 +31,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0303-range-sum-query-immutable) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0053-maximum-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
