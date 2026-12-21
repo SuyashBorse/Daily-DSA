@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0303-range-sum-query-immutable](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0485-max-consecutive-ones) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -41,4 +43,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
