@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0125-valid-palindrome) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -57,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
