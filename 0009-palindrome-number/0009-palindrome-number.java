@@ -4,7 +4,7 @@ class Solution {
             return false;
         }
 
-        String s = Integer.toString(x);
+        String s = String.valueOf(x);
         int left = 0;
         int right = s.length() - 1;
 
