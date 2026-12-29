@@ -1,6 +1,6 @@
 class Solution {
     public boolean isPalindrome(int x) {
-        if(x < 0){
+        if( x < 0){
             return false;
         }
 
@@ -12,7 +12,7 @@ class Solution {
             if(s.charAt(left) != s.charAt(right)){
                 return false;
             }
-             left++;
+            left++;
             right--;
         }
         return true;
