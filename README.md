@@ -79,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0014-longest-common-prefix) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
