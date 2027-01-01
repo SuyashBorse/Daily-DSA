@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0053-maximum-subarray](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0303-range-sum-query-immutable) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0344-reverse-string) |
 | [0917-reverse-only-letters](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0917-reverse-only-letters) |
 ## Prefix Sum
@@ -87,4 +89,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
