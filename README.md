@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0724-find-pivot-index) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0344-reverse-string) |
 | [0917-reverse-only-letters](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0917-reverse-only-letters) |
 ## Prefix Sum
