@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0485-max-consecutive-ones) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0268-missing-number) |
 ## Trie
 |  |
 | ------- |
@@ -92,4 +95,13 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0009-palindrome-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
