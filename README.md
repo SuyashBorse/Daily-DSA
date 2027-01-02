@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0344-reverse-string) |
@@ -114,4 +115,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0141-linked-list-cycle) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/SuyashBorse/https-github.com-SuyashBorse-Daily-DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
